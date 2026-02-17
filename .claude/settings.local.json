@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx hexo clean:*)",
+      "Bash(npx hexo generate)",
+      "Bash(npx hexo server)",
+      "Bash(timeout:*)",
+      "Bash(hexo s:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill:*)"
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+archive:
+  default: 目前總共有 %d 篇日誌
+  category: 當前分類：
+  tag: 當前標籤：
+
+category:
+  zero: 暫無分類
+  one: 目前總共有 1 個分類
+  other: 目前總共有 %d 個分類
+
+comment:
+  title: 評論列表
+
+donate:
+  text: 贊助
+
+friend:
+  about: 空即是空
+
+menu:
+  home: 首頁
+  category: 分類
+  category-archive: 分類歸檔
+  tag: 標籤
+  tag-archive: 標籤歸檔
+  archive: 歸檔
+
+pagination:
+  prev: 上一頁
+  next: 下一頁
+
+post:
+  sticky: 置頂
+  description: 摘要：
+  more: 閱讀全文
+  date: 發布日期：
+  visitor: 瀏覽次數：
+  comment: 留言：
+  post: 發布於
+  tags: 標籤：
+  categories: 分類：
+  prev: 上一篇：
+  next: 下一篇：
+
+suffix:
+  author: 文章作者：
+  from: 文章出處：
+  about: 作者簡介：
+  theme: 關於主題：
+  copyright: 
+    title: 版權聲明：
+    default: 除非文章特別說明，否則均採用 <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" title="BY-NC-SA" target="_blank">BY-NC-SA</a> 協議，轉載時請註明出處。
+    prohibit: 未經許可，嚴禁轉載｜版權所有，翻印必究
+    reproduce: 文章內容取自網路，來源不明，若有侵權問題請聯繫站長刪除。
+
+tag:
+  zero: 暫無標籤
+  one: 目前總共有 1 個標籤
+  other: 目前總共有 %d 個標籤
